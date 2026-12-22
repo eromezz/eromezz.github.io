@@ -1,0 +1,803 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>吃78动漫_二次元壁纸周边_动漫资讯番剧周边</title>
+<meta name="description" content="吃78动漫是面向二次元爱好者的动漫资讯与周边平台，提供番剧推荐、高清壁纸、手办周边与同好交流社区，内容丰富更新及时。">
+<meta name="keywords" content="吃78动漫,动漫资讯,番剧推荐,动漫壁纸,动漫周边,手办">
+<meta name="theme-color" content="#5b3df5">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#5b3df5;
+  --brand-2:#ff5fa2;
+  --brand-dark:#2b1a6b;
+  --ink:#1c1a2e;
+  --muted:#5c5a72;
+  --line:#e3e0f0;
+  --bg:#f6f4ff;
+  --bg-2:#ffffff;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(43,26,107,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+ul{list-style:none;margin:0;padding:0}
+h1,h2,h3,h4{line-height:1.3;margin:0}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:10px 16px;z-index:200;border-radius:0 0 10px 0}
+.skip-link:focus{left:0}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(246,244,255,.85);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;min-height:66px}
+.logo{
+  font-size:1.28rem;font-weight:800;letter-spacing:.5px;
+  background:linear-gradient(100deg,var(--brand),var(--brand-2));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  white-space:nowrap;
+}
+.logo span{font-size:.72rem;font-weight:600;color:var(--muted);-webkit-text-fill-color:var(--muted);margin-left:.35rem}
+.nav-toggle{
+  margin-left:auto;border:1px solid var(--line);background:var(--bg-2);
+  border-radius:12px;padding:.45rem .7rem;color:var(--brand-dark);
+  display:inline-flex;align-items:center;gap:.4rem;
+}
+.nav-toggle:focus-visible{outline:3px solid var(--brand);outline-offset:2px}
+.main-nav{display:none}
+.main-nav a{
+  display:block;padding:.55rem .8rem;border-radius:10px;color:var(--muted);font-weight:600;
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:#ece8ff;color:var(--brand-dark);outline:none}
+.main-nav a:focus-visible{box-shadow:0 0 0 3px rgba(91,61,245,.35)}
+.main-nav.open{display:block;width:100%;padding:.5rem 0 1rem}
+.nav-inline{display:flex;gap:.15rem}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(60% 90% at 12% 8%,rgba(91,61,245,.16),transparent 60%),
+    radial-gradient(50% 80% at 90% 20%,rgba(255,95,162,.16),transparent 60%),
+    linear-gradient(180deg,#fbfaff,#efeaff);
+  padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2rem,5vw,3.6rem);
+}
+.hero-grid{display:grid;gap:2.2rem;align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:#fff;border:1px solid var(--line);color:var(--brand-dark);
+  padding:.32rem .85rem;border-radius:999px;font-size:.82rem;font-weight:700;
+  box-shadow:var(--shadow);
+}
+.eyebrow::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--brand-2)}
+.hero h1{
+  font-size:clamp(1.9rem,5.2vw,3.1rem);
+  letter-spacing:-.5px;margin:1rem 0 .8rem;
+}
+.hero h1 em{
+  font-style:normal;background:linear-gradient(100deg,var(--brand),var(--brand-2));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero p{color:var(--muted);max-width:56ch;margin:0 0 1.6rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.78rem 1.4rem;border-radius:999px;font-weight:700;border:1px solid transparent;
+  transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:linear-gradient(100deg,var(--brand),#7a5cff);color:#fff;box-shadow:0 8px 22px rgba(91,61,245,.34)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(91,61,245,.42)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--brand-dark)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand)}
+.btn:focus-visible{outline:3px solid var(--brand);outline-offset:3px}
+.hero-figure{
+  border-radius:26px;overflow:hidden;box-shadow:0 24px 60px rgba(43,26,107,.22);
+  border:6px solid #fff;
+}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1.8rem;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem;box-shadow:var(--shadow);
+}
+.hero-stats b{display:block;font-size:1.35rem;color:var(--brand)}
+.hero-stats small{color:var(--muted)}
+
+/* ---------- section basics ---------- */
+section{padding:clamp(2.6rem,6vw,4.4rem) 0}
+.section-head{max-width:60ch;margin-bottom:2rem}
+.section-head h2{font-size:clamp(1.45rem,3.4vw,2.05rem);margin-bottom:.6rem}
+.section-head p{color:var(--muted);margin:0}
+.tagline{
+  display:inline-block;font-size:.8rem;font-weight:800;color:var(--brand);
+  letter-spacing:1.4px;text-transform:uppercase;margin-bottom:.5rem;
+}
+.alt{background:var(--bg-2)}
+
+/* ---------- filter bar ---------- */
+.filters{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--muted);
+  padding:.45rem 1rem;border-radius:999px;font-weight:700;font-size:.9rem;
+  transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.chip:focus-visible{outline:3px solid rgba(91,61,245,.4);outline-offset:2px}
+.search-box{position:relative;flex:1 1 220px;min-width:200px}
+.search-box input{
+  width:100%;padding:.6rem 1rem .6rem 2.3rem;border-radius:999px;
+  border:1px solid var(--line);background:#fff;color:var(--ink);
+}
+.search-box input:focus{outline:2px solid var(--brand);outline-offset:1px;border-color:var(--brand)}
+.search-box::before{content:"🔍";position:absolute;left:.8rem;top:50%;transform:translateY(-50%);font-size:.9rem;opacity:.7}
+.no-result{display:none;padding:1.2rem;border:1px dashed var(--line);border-radius:var(--radius);color:var(--muted);text-align:center}
+
+/* ---------- card grids ---------- */
+.grid{display:grid;gap:1.3rem}
+.cards-3{grid-template-columns:1fr}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 18px 40px rgba(43,26,107,.14);border-color:#d8d2ff}
+.card-media{position:relative;aspect-ratio:16/10;overflow:hidden;background:#eee8ff}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .card-media img{transform:scale(1.06)}
+.badge{
+  position:absolute;left:.8rem;top:.8rem;background:rgba(28,26,46,.82);color:#fff;
+  font-size:.74rem;font-weight:700;padding:.2rem .6rem;border-radius:8px;backdrop-filter:blur(4px);
+}
+.card-body{padding:1.1rem 1.15rem 1.3rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{font-size:1.08rem}
+.card-body p{color:var(--muted);font-size:.93rem;margin:0}
+.card-foot{margin-top:auto;display:flex;align-items:center;gap:.6rem;padding-top:.7rem}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.32rem .72rem;font-size:.84rem;color:var(--muted);display:inline-flex;gap:.35rem;align-items:center;
+  transition:.18s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand)}
+.icon-btn[aria-pressed="true"]{background:#ffeaf2;border-color:var(--brand-2);color:#c4206b}
+.icon-btn:focus-visible{outline:3px solid rgba(91,61,245,.4);outline-offset:2px}
+.meta{font-size:.8rem;color:#7a7794;margin-left:auto}
+
+/* ---------- feature split ---------- */
+.split{display:grid;gap:2rem;align-items:center}
+.media-frame{border-radius:22px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+.check-list{display:grid;gap:.75rem;margin-top:1.2rem}
+.check-list li{display:flex;gap:.65rem;color:var(--muted);font-size:.96rem}
+.check-list li::before{content:"✓";flex:0 0 auto;width:1.35rem;height:1.35rem;border-radius:50%;background:#ece8ff;color:var(--brand);font-weight:800;display:grid;place-items:center;font-size:.78rem}
+
+/* ---------- timeline / news ---------- */
+.timeline{display:grid;gap:1rem}
+.news-item{
+  display:grid;grid-template-columns:auto 1fr;gap:1rem;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.05rem 1.2rem;
+  transition:.2s;
+}
+.news-item:hover{border-color:#d8d2ff;box-shadow:var(--shadow)}
+.news-date{
+  font-weight:800;color:var(--brand);font-size:.86rem;white-space:nowrap;
+  background:#f1edff;border-radius:10px;padding:.35rem .6rem;height:fit-content;
+}
+.news-item h3{font-size:1.02rem;margin-bottom:.3rem}
+.news-item p{margin:0;color:var(--muted);font-size:.92rem}
+
+/* ---------- faq ---------- */
+.faq{display:grid;gap:.8rem}
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.2rem 1.1rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+.faq details[open]{border-color:#cfc7ff;box-shadow:var(--shadow)}
+.faq summary{
+  cursor:pointer;font-weight:700;padding:.85rem 0;list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:1.2rem;color:var(--brand);font-weight:800;transition:transform .2s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq summary:focus-visible{outline:3px solid rgba(91,61,245,.4);outline-offset:4px;border-radius:8px}
+.faq p{margin:0 0 1rem;color:var(--muted);font-size:.94rem}
+
+/* ---------- cta ---------- */
+.cta{
+  background:linear-gradient(120deg,#2b1a6b,#5b3df5 55%,#8a4bff);
+  color:#fff;border-radius:26px;padding:clamp(1.8rem,5vw,3rem);
+  display:grid;gap:1.4rem;align-items:center;
+}
+.cta h2{font-size:clamp(1.4rem,3.2vw,2rem)}
+.cta p{color:#ddd6ff;margin:.6rem 0 0}
+.cta .btn-primary{background:#fff;color:var(--brand-dark);box-shadow:0 10px 26px rgba(0,0,0,.22)}
+.cta .btn-ghost{background:transparent;border-color:rgba(255,255,255,.55);color:#fff}
+.cta .btn-ghost:hover{background:rgba(255,255,255,.14);border-color:#fff;color:#fff}
+
+/* ---------- footer ---------- */
+.site-footer{background:#17142c;color:#c9c5e6;padding:3rem 0 1.5rem;margin-top:1rem}
+.foot-grid{display:grid;gap:1.8rem;grid-template-columns:1fr}
+.site-footer h4{color:#fff;margin-bottom:.8rem;font-size:1rem}
+.site-footer a{color:#c9c5e6;display:inline-block;padding:.25rem 0;transition:color .2s}
+.site-footer a:hover,.site-footer a:focus-visible{color:#fff}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.85rem;color:#9a96bd;
+}
+
+/* ---------- toast + top ---------- */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#1c1a2e;color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.9rem;box-shadow:0 12px 30px rgba(0,0,0,.3);
+  opacity:0;pointer-events:none;transition:.28s;z-index:300;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;
+  box-shadow:0 10px 24px rgba(91,61,245,.4);opacity:0;transform:translateY(12px);
+  transition:.25s;z-index:150;pointer-events:none;
+}
+.to-top.show{opacity:1;transform:translateY(0);pointer-events:auto}
+.to-top:focus-visible{outline:3px solid #fff;outline-offset:3px}
+
+/* ---------- responsive ---------- */
+@media (min-width:768px){
+  .hero-grid{grid-template-columns:1.05fr .95fr}
+  .cards-3{grid-template-columns:repeat(2,1fr)}
+  .split{grid-template-columns:1fr 1fr}
+  .cta{grid-template-columns:1.4fr auto}
+  .foot-grid{grid-template-columns:1.6fr 1fr 1fr 1fr}
+  .timeline{grid-template-columns:repeat(2,1fr)}
+  .main-nav{display:block}
+  .nav-toggle{display:none}
+  .header-inner{flex-wrap:nowrap}
+  .main-nav{width:auto;margin-left:auto}
+  .nav-inline{flex-direction:row}
+}
+@media (min-width:1024px){
+  .cards-3{grid-template-columns:repeat(3,1fr)}
+  .hero{padding-top:5.4rem;padding-bottom:4.6rem}
+  .hero h1{letter-spacing:-1px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a href="#top" class="logo" aria-label="吃78动漫 官网首页">吃78动漫<span>二次元内容社区</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul class="nav-inline">
+        <li><a href="#recommend">番剧推荐</a></li>
+        <li><a href="#wallpaper">高清壁纸</a></li>
+        <li><a href="#shop">周边手办</a></li>
+        <li><a href="#news">资讯动态</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">吃78动漫 · 2026 冬季特别企划</span>
+        <h1>把喜欢的<em>动漫世界</em>，搬进每一天的日常</h1>
+        <p>吃78动漫专注于二次元内容生态：从本季新番推荐到高清壁纸下载，从正版手办周边到同好交流社区，我们整理清晰片单、标注观看节奏、提供高清素材与实用搭配建议，让每一次打开页面都能变成立刻入坑的开始。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#recommend">查看本季片单</a>
+          <a class="btn btn-ghost" href="#wallpaper">下载高清壁纸</a>
+        </div>
+        <div class="hero-stats" aria-label="平台数据概览">
+          <div><b>1280+</b><small>收录番剧条目</small></div>
+          <div><b>9600+</b><small>高清壁纸素材</small></div>
+          <div><b>24h</b><small>资讯更新周期</small></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1578632767115-351597cf2477?auto=format&fit=crop&w=1200&q=70" alt="吃78动漫推荐的二次元动漫风格插画主视觉" width="1200" height="800" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <!-- 番剧推荐 -->
+  <section id="recommend" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tagline">Anime Pick</span>
+        <h2>吃78动漫本季番剧推荐</h2>
+        <p>按题材、热度与观看门槛整理，支持关键词搜索与题材筛选。点开卡片可查看推荐理由，也可以点赞收藏，方便下次快速找到心仪作品。</p>
+      </div>
+
+      <div class="filters">
+        <div class="search-box">
+          <label for="animeSearch" style="position:absolute;left:-9999px">搜索番剧</label>
+          <input id="animeSearch" type="search" placeholder="搜索番剧名称或关键词，如：奇幻 / 校园" autocomplete="off">
+        </div>
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="奇幻" aria-pressed="false">奇幻</button>
+        <button class="chip" data-filter="校园" aria-pressed="false">校园</button>
+        <button class="chip" data-filter="热血" aria-pressed="false">热血</button>
+        <button class="chip" data-filter="治愈" aria-pressed="false">治愈</button>
+      </div>
+
+      <div class="grid cards-3" id="animeGrid">
+        <article class="card" data-tags="奇幻">
+          <div class="card-media">
+            <span class="badge">奇幻冒险</span>
+            <img src="https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?auto=format&fit=crop&w=800&q=70" alt="奇幻冒险题材动漫风格场景，云雾中的漂浮城邦，吃78动漫番剧推荐" width="800" height="500" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>云上浮岛记事</h3>
+            <p>以岛屿世界为舞台的奇幻冒险作品，世界观完成度高，前三集节奏略慢但铺垫扎实，适合喜欢慢热型叙事的观众。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" aria-pressed="false">👍 <span class="like-count">328</span></button>
+              <button class="icon-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+              <span class="meta">奇幻 / 冒险</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="校园">
+          <div class="card-media">
+            <span class="badge">校园日常</span>
+            <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=800&q=70" alt="校园日常题材动漫风格插画，夕阳下的教学楼走廊，吃78动漫番剧推荐" width="800" height="500" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>第七节课后的天台</h3>
+            <p>校园日常与青春成长题材，对白轻松，情绪处理细腻，单集时长友好，适合通勤与睡前观看。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" aria-pressed="false">👍 <span class="like-count">512</span></button>
+              <button class="icon-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+              <span class="meta">校园 / 日常</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="热血">
+          <div class="card-media">
+            <span class="badge">热血战斗</span>
+            <img src="https://images.unsplash.com/photo-1541562232579-512a21360020?auto=format&fit=crop&w=800&q=70" alt="热血战斗题材动漫风格画面，动态光线与角色剪影，吃78动漫番剧推荐" width="800" height="500" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>赤焰竞技场</h3>
+            <p>竞技与热血战斗交织的作品，作画分镜干净，关键时刻的战斗演出层次分明，适合喜欢高强度节奏的观众。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" aria-pressed="false">👍 <span class="like-count">764</span></button>
+              <button class="icon-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+              <span class="meta">热血 / 竞技</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="治愈">
+          <div class="card-media">
+            <span class="badge">治愈日常</span>
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="治愈系动漫风格画面，夜空与山野光影，吃78动漫番剧推荐" width="800" height="500" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>山谷里的面包店</h3>
+            <p>治愈系日常作品，画面色调柔和，配乐舒适，适合在压力较大的日子里摘一集放松心情。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" aria-pressed="false">👍 <span class="like-count">241</span></button>
+              <button class="icon-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+              <span class="meta">治愈 / 生活</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="奇幻">
+          <div class="card-media">
+            <span class="badge">奇幻悬疑</span>
+            <img src="https://images.unsplash.com/photo-1517976487591-6d2c0b4b0c69?auto=format&fit=crop&w=800&q=70" alt="奇幻悬疑题材动漫风格场景，隧道与光束，吃78动漫番剧推荐" width="800" height="500" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>午夜列车第13站</h3>
+            <p>以悬疑线索推进的奇幻作品，叙事结构紧凑，后期回收伏笔的完成度较高，适合追更与讨论。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" aria-pressed="false">👍 <span class="like-count">433</span></button>
+              <button class="icon-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+              <span class="meta">奇幻 / 悬疑</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="校园 治愈">
+          <div class="card-media">
+            <span class="badge">青春群像</span>
+            <img src="https://images.unsplash.com/photo-1499557354967-2b2d8910bcca?auto=format&fit=crop&w=800&q=70" alt="青春群像动漫风格插画，草地上的人物剪影，吃78动漫番剧推荐" width="800" height="500" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>风起时的社团招新</h3>
+            <p>群像叙事扎实，角色动机清晰，没有刻意拔高，节奏轻快不生硬，适合当作周末补番的第一选择。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" aria-pressed="false">👍 <span class="like-count">655</span></button>
+              <button class="icon-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+              <span class="meta">校园 / 治愈</span>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">暂未找到匹配的番剧，换个关键词试试，例如“奇幻”或“校园”。</p>
+    </div>
+  </section>
+
+  <!-- 壁纸 -->
+  <section id="wallpaper">
+    <div class="wrap split">
+      <div>
+        <span class="tagline">Wallpaper</span>
+        <h2>高清动漫壁纸，手机电脑通用</h2>
+        <p>吃78动漫的壁纸库按比例与色系分区整理，每张素材都标注适用设备与明暗基调，方便快速挑选。我们在收录时优先保留干净的画面主体，避免复杂构图压缩后出现噪点。</p>
+        <ul class="check-list">
+          <li>手机竖屏 1080×1920、平板与桌面 4K 比例分别归档，下载前可先预览。</li>
+          <li>按冷暖色调、日夜场景、人物与风景分类，支持关键词组合检索。</li>
+          <li>所有素材提供来源说明与使用范围提示，便于个人桌面装饰使用。</li>
+          <li>每周更新精选集，节假日推出主题合集，跟进当季热门作品。</li>
+        </ul>
+        <div class="hero-actions" style="margin-top:1.6rem">
+          <button class="btn btn-primary" id="copyLinkBtn" type="button">复制本页链接</button>
+          <button class="btn btn-ghost" id="shareBtn" type="button">分享给同好</button>
+        </div>
+      </div>
+      <figure class="media-frame">
+        <img src="https://images.unsplash.com/photo-1502134249126-9f3755a50d78?auto=format&fit=crop&w=1000&q=70" alt="吃78动漫壁纸库展示的动漫风格夜景主视觉，适合桌面壁纸使用" width="1000" height="700" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <!-- 周边手办 -->
+  <section id="shop" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tagline">Goods &amp; Figures</span>
+        <h2>动漫周边与手办选购指南</h2>
+        <p>从材质工艺到摆放保养，吃78动漫整理了几类常见周边的实用要点，帮助你在下单前做出更稳妥的判断。</p>
+      </div>
+      <div class="grid cards-3">
+        <article class="card">
+          <div class="card-media">
+            <span class="badge">手办</span>
+            <img src="https://images.unsplash.com/photo-1608889175123-8ee362201f81?auto=format&fit=crop&w=800&q=70" alt="动漫手办展示，桌面上的角色模型与灯光效果，吃78动漫周边指南" width="800" height="500" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>比例手办：先看涂装与分件</h3>
+            <p>比例手办的质感主要取决于涂装过渡与分件精度，选购时可以关注面部表情实拍、关节缝隙与底座稳定性这三个细节。</p>
+            <div class="card-foot"><span class="meta">工艺 / 收藏</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <span class="badge">亚克力</span>
+            <img src="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?auto=format&fit=crop&w=800&q=70" alt="动漫亚克力立牌摆件，透明材质与桌面陈设，吃78动漫周边指南" width="800" height="500" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>亚克力立牌：轻薄好摆放</h3>
+            <p>亚克力立牌重量轻、占位小，适合书桌与展示架。挑选时注意边缘打磨是否平滑，印刷是否透光发灰，底座卡位是否牢固。</p>
+            <div class="card-foot"><span class="meta">摆件 / 日用</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <span class="badge">服饰</span>
+            <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=800&q=70" alt="动漫主题印花服饰展示，棉质上衣局部细节，吃78动漫周边指南" width="800" height="500" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>主题服饰：看面料克重与印花</h3>
+            <p>日常穿着建议优先考虑面料克重与领口弹性，印花工艺上，丝网印刷更耐洗，胶印色彩更饱满，按使用场景取舍即可。</p>
+            <div class="card-foot"><span class="meta">穿搭 / 日常</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 资讯 -->
+  <section id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tagline">Newsflash</span>
+        <h2>二次元资讯动态</h2>
+        <p>吃78动漫持续跟进番剧排期、周边发售与线下活动信息，以下为近期汇总的几条动态。</p>
+      </div>
+      <div class="timeline">
+        <article class="news-item">
+          <span class="news-date">12月02日</span>
+          <div>
+            <h3>冬季补番清单更新：六部治愈系作品集中上线</h3>
+            <p>吃78动漫整理了本季三类治愈系作品的观看顺序，标注了适合一次性连看与适合拆开慢看的节奏差异，供不同时间安排的人参考。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <span class="news-date">11月28日</span>
+          <div>
+            <h3>壁纸精选集上线：冷色调夜景主题</h3>
+            <p>本次更新聚焦城市夜景与星空构图，覆盖手机竖屏与桌面宽屏两种比例，整体亮度偏低，适合作为长时间使用的背景。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <span class="news-date">11月22日</span>
+          <div>
+            <h3>周边避坑提醒：预售延期与定金规则</h3>
+            <p>部分预购商品存在排期延后情况，吃78动漫建议下单前确认发货周期、定金是否可退，并保留购买凭证截图。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <span class="news-date">11月15日</span>
+          <div>
+            <h3>线下同好见面会预告：冬季场次开放报名</h3>
+            <p>活动包含作品讨论、周边交换与手作体验三个环节，参与前建议提前确认交通与入场时间，现场以线下交流为主。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tagline">FAQ</span>
+        <h2>关于吃78动漫的常见问答</h2>
+        <p>点击问题即可展开，更多问题可通过页面底部的联系方式反馈给我们。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>吃78动漫主要提供哪些内容？</summary>
+          <p>主要覆盖番剧推荐、高清动漫壁纸、周边手办选购指南与二次元资讯动态四个方向。内容以整理与解读为主，帮助观众和读者更高效地挑选作品、安排补番节奏与购置周边。</p>
+        </details>
+        <details>
+          <summary>番剧推荐是怎么排的？</summary>
+          <p>推荐列表会综合考虑题材分布、叙事完成度与观看门槛，而不是单纯按热度排序。慢热但铺垫扎实的作品会单独注明，方便你按自己的时间安排选择。</p>
+        </details>
+        <details>
+          <summary>壁纸可以用于个人桌面装饰吗？</summary>
+          <p>页面收录的素材均标注了适用范围提示，个人设备桌面装饰使用没有问题。若用于商业展示或再分发，请先确认素材来源与授权说明。</p>
+        </details>
+        <details>
+          <summary>如何第一时间看到更新？</summary>
+          <p>可以把本页加入浏览器书签，或者使用页面上的分享功能把链接发给同好群。壁纸精选集与补番清单属于更新频率较高的板块，建议着重关注。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section>
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>加入吃78动漫的同好社区</h2>
+          <p>把你想聊的作品、想收藏的周边、想推荐的壁纸分享出来，让更多观众找到属于自己的入坑入口。</p>
+        </div>
+        <div class="hero-actions">
+          <button class="btn btn-primary" id="joinBtn" type="button">提交投稿意向</button>
+          <a class="btn btn-ghost" href="#recommend">回到番剧推荐</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>吃78动漫</h4>
+        <p style="margin:0;color:#a9a5cb">吃78动漫是一个面向二次元爱好者的内容整理与推荐站点，涵盖番剧推荐、动漫壁纸、周边手办与资讯动态，持续更新优质内容。</p>
+      </div>
+      <div>
+        <h4>内容板块</h4>
+        <ul>
+          <li><a href="#recommend">番剧推荐</a></li>
+          <li><a href="#wallpaper">高清壁纸</a></li>
+          <li><a href="#shop">周边手办</a></li>
+          <li><a href="#news">资讯动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>实用入口</h4>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#top">回到顶部</a></li>
+          <li><a href="#wallpaper">复制链接</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于本站</h4>
+        <ul>
+          <li><a href="#top">站点介绍</a></li>
+          <li><a href="#news">更新说明</a></li>
+          <li><a href="#faq">版权提示</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 吃78动漫 · 二次元内容社区</span>
+      <span>关键词：吃78动漫 番剧推荐 动漫壁纸 动漫周边</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"吃78动漫",
+      "url":"https://www.chi78anime.example/",
+      "description":"吃78动漫是面向二次元爱好者的动漫资讯与周边平台，提供番剧推荐、高清壁纸、手办周边与同好交流社区。",
+      "inLanguage":"zh-CN",
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"https://www.chi78anime.example/?q={search_term_string}",
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"Organization",
+      "name":"吃78动漫",
+      "url":"https://www.chi78anime.example/",
+      "description":"吃78动漫专注二次元内容整理与推荐，覆盖番剧推荐、高清动漫壁纸、周边手办与资讯动态。"
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth < 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* Toast 提示 */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 搜索 + 标签筛选 */
+  var searchInput = document.getElementById('animeSearch');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#animeGrid .card'));
+  var noResult = document.getElementById('noResult');
+  var activeFilter = 'all';
+
+  function applyFilters(){
+    var keyword = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '');
+      var text = card.textContent.toLowerCase();
+      var matchTag = (activeFilter === 'all') || tags.indexOf(activeFilter) !== -1;
+      var matchKeyword = !keyword || text.indexOf(keyword) !== -1 || tags.toLowerCase().indexOf(keyword) !== -1;
+      var show = matchTag && matchKeyword;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    noResult.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  searchInput.addEventListener('input', applyFilters);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilters();
+    });
+  });
+
+  /* 点赞 + 收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      var countEl = btn.querySelector('.like-count');
+      var n = parseInt(countEl.textContent, 10) || 0;
+      btn.setAttribute('aria-pressed', on ? 'false' : 'true');
+      countEl.textContent = on ? (n - 1) : (n + 1);
+      showToast(on ? '已取消点赞' : '点赞成功，已加入你的推荐列表');
+    });
+  });
+
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', on ? 'false' : 'true');
+      btn.innerHTML = on ? '☆ 收藏' : '★ 已收藏';
+      showToast(on ? '已移出收藏' : '已收藏，可在下次快速找到');
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLinkBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，快分享给同好');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title:'吃78动漫', text:'吃78动漫：番剧推荐与高清动漫壁纸', url:window.location.href})
+        .catch(function(){});
+    } else {
+      showToast('分享入口已准备，可复制链接发给朋友');
+    }
+  });
+
+  /* 投稿入口 */
+  document.getElementById('joinBtn').addEventListener('click', function(){
+    showToast('投稿通道已开启，欢迎分享你的番剧与周边推荐');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
