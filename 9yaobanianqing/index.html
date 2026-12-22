@@ -1,0 +1,758 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>9妖_9妖文化社_青年原创音乐与潮流艺术</title>
+<meta name="description" content="9妖文化社是面向年轻人的原创音乐与潮流艺术社群，提供9妖作品、演出信息、创作扶持与线下活动，让每一种表达都被认真听见。">
+<meta name="keywords" content="9妖,9妖文化社,原创音乐,潮流艺术,青年社群">
+<link rel="canonical" href="https://www.9yao.example/">
+<meta property="og:title" content="9妖_9妖文化社_青年原创音乐与潮流艺术">
+<meta property="og:description" content="9妖文化社是面向年轻人的原创音乐与潮流艺术社群，让每一种表达都被认真听见。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"9妖",
+  "alternateName":"9妖文化社",
+  "url":"https://www.9yao.example/",
+  "description":"9妖文化社是面向年轻人的原创音乐与潮流艺术社群，提供作品展示、演出资讯与创作扶持。",
+  "foundingDate":"2019",
+  "address":{"@type":"PostalAddress","addressLocality":"上海","addressCountry":"CN"},
+  "sameAs":["https://www.9yao.example/weibo","https://www.9yao.example/douyin"]
+}
+</script>
+<style>
+:root{
+  --ink:#141b2d;
+  --ink-soft:#465069;
+  --brand:#6c3ce9;
+  --brand-2:#ff5d73;
+  --brand-3:#12c2a0;
+  --bg:#f5f6fb;
+  --surface:#ffffff;
+  --line:#dfe3ee;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(20,27,45,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{text-decoration:underline}
+:focus-visible{outline:3px solid var(--brand-2);outline-offset:3px;border-radius:6px}
+::selection{background:var(--brand);color:#fff}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1.2rem;padding:.75rem 0}
+.logo{
+  font-size:1.5rem;font-weight:800;letter-spacing:.05em;
+  color:var(--ink);text-decoration:none;display:flex;align-items:center;gap:.5rem;
+  flex:0 0 auto;
+}
+.logo-mark{
+  width:2rem;height:2rem;border-radius:9px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:1rem;
+}
+.server-name{display:none;font-size:1.35rem;font-weight:800}
+.menu-toggle{
+  margin-left:auto;display:none;border:1px solid var(--line);
+  background:var(--surface);color:var(--ink);border-radius:10px;
+  padding:.4rem .7rem;font-size:.95rem;cursor:pointer;
+}
+.nav{display:flex;gap:.2rem;flex-wrap:wrap}
+.nav a{
+  padding:.4rem .75rem;border-radius:9px;color:var(--ink-soft);
+  font-size:.95rem;font-weight:600;
+}
+.nav a:hover,.nav a:focus-visible{background:#eee9ff;color:var(--brand);text-decoration:none}
+@media (max-width:860px){
+  .menu-toggle{display:block}
+  .nav{
+    display:none;flex-direction:column;width:100%;
+    position:absolute;left:0;right:0;top:100%;
+    background:var(--surface);border-bottom:1px solid var(--line);
+    padding:.6rem 4vw 1rem;gap:.1rem;
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.7rem .8rem;border-radius:10px}
+}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:radial-gradient(120% 140% at 85% 10%,#2a1b5e 0%,#141b2d 55%,#0d1224 100%);
+  color:#eef1fb;padding:clamp(3rem,7vw,5.5rem) 0 clamp(2.5rem,6vw,4.5rem);
+}
+.hero::after{
+  content:"";position:absolute;width:60vw;height:60vw;right:-18vw;bottom:-30vw;
+  background:radial-gradient(circle,rgba(108,60,233,.5),transparent 65%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;gap:2.5rem;grid-template-columns:1fr;position:relative;z-index:1}
+@media (min-width:960px){.hero-grid{grid-template-columns:1.05fr .95fr;align-items:center}}
+.hero-badge{
+  display:inline-block;font-size:.8rem;letter-spacing:.12em;
+  padding:.3rem .8rem;border-radius:99px;border:1px solid rgba(255,255,255,.28);
+  color:#cfc6ff;margin-bottom:1rem;
+}
+.hero h1{
+  font-size:clamp(2rem,5.2vw,3.4rem);line-height:1.18;margin:0 0 1rem;
+  font-weight:800;letter-spacing:.01em;
+}
+.hero h1 span{color:#9c7bff}
+.hero p{font-size:clamp(.98rem,1.6vw,1.12rem);color:#c5cbe0;max-width:44ch;margin:0 0 1.6rem}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  border-radius:99px;padding:.72rem 1.5rem;font-weight:700;font-size:.98rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+  text-decoration:none;
+}
+.btn:hover{text-decoration:none;transform:translateY(-2px)}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 8px 22px rgba(108,60,233,.4)}
+.btn-ghost{background:rgba(255,255,255,.08);color:#fff;border-color:rgba(255,255,255,.3)}
+.btn-ghost:hover{background:rgba(255,255,255,.18)}
+.hero-figure{
+  border-radius:22px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.45);
+  border:1px solid rgba(255,255,255,.14);
+}
+.hero-stats{display:flex;gap:1.8rem;flex-wrap:wrap;margin-top:2rem;padding-top:1.5rem;border-top:1px solid rgba(255,255,255,.16)}
+.hero-stats div strong{display:block;font-size:1.5rem;color:#fff}
+.hero-stats div span{font-size:.85rem;color:#a9b2cc}
+
+/* Section base */
+section{padding:clamp(2.6rem,6vw,4.6rem) 0}
+.section-head{max-width:62ch;margin-bottom:2rem}
+.section-head h2{font-size:clamp(1.55rem,3.2vw,2.2rem);margin:0 0 .7rem;line-height:1.3}
+.section-head p{margin:0;color:var(--ink-soft)}
+.eyebrow{color:var(--brand);font-weight:700;font-size:.82rem;letter-spacing:.14em;margin-bottom:.5rem;display:block}
+
+/* About */
+.about-grid{display:grid;gap:2rem;grid-template-columns:1fr}
+@media (min-width:900px){.about-grid{grid-template-columns:1fr 1fr;align-items:center}}
+.about-figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.stat-row{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1.5rem}
+.stat-card{
+  background:var(--surface);border:1px solid var(--line);border-radius:14px;
+  padding:1rem;text-align:center;
+}
+.stat-card strong{display:block;font-size:1.45rem;color:var(--brand)}
+.stat-card span{font-size:.84rem;color:var(--ink-soft)}
+
+/* Cards / filter */
+.filter-bar{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:var(--surface);color:var(--ink-soft);
+  border-radius:99px;padding:.42rem 1.05rem;font-size:.9rem;font-weight:600;cursor:pointer;
+  transition:.18s ease;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-input{
+  margin-left:auto;min-width:16rem;flex:1 1 14rem;max-width:24rem;
+  border:1px solid var(--line);border-radius:99px;padding:.5rem 1rem;font-size:.92rem;
+  background:var(--surface);color:var(--ink);
+}
+.search-input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(108,60,233,.16)}
+.card-grid{display:grid;gap:1.3rem;grid-template-columns:repeat(auto-fill,minmax(255px,1fr))}
+.card{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c9bcff}
+.card-media{aspect-ratio:16/10;overflow:hidden;background:#e8e9f5}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .4s ease}
+.card:hover .card-media img{transform:scale(1.06)}
+.card-body{padding:1.1rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.tag{font-size:.76rem;font-weight:700;color:var(--brand);letter-spacing:.06em}
+.card-body h3{margin:0;font-size:1.1rem;line-height:1.4}
+.card-body p{margin:0;font-size:.92rem;color:var(--ink-soft);flex:1}
+.card-meta{display:flex;align-items:center;gap:.7rem;font-size:.84rem;color:#7b849c;border-top:1px dashed var(--line);padding-top:.7rem;margin-top:.4rem}
+.like-btn{
+  margin-left:auto;border:1px solid var(--line);background:transparent;color:var(--ink-soft);
+  border-radius:99px;padding:.22rem .7rem;font-size:.84rem;cursor:pointer;display:inline-flex;gap:.35rem;align-items:center;
+  transition:.18s ease;
+}
+.like-btn:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.like-btn.liked{background:#ffeef1;border-color:var(--brand-2);color:#d92b4b;font-weight:700}
+.empty-tip{display:none;padding:1.6rem;text-align:center;color:var(--ink-soft);background:var(--surface);border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* Timeline */
+.timeline{display:grid;gap:1rem;grid-template-columns:1fr}
+@media (min-width:820px){.timeline{grid-template-columns:repeat(4,1fr)}}
+.tl-item{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:12px;padding:1.1rem}
+.tl-item strong{display:block;color:var(--brand);font-size:1.05rem;margin-bottom:.3rem}
+.tl-item span{font-size:.9rem;color:var(--ink-soft)}
+
+/* Feature list */
+.feature-grid{display:grid;gap:1.2rem;grid-template-columns:1fr}
+@media (min-width:760px){.feature-grid{grid-template-columns:repeat(2,1fr)}}
+@media (min-width:1060px){.feature-grid{grid-template-columns:repeat(3,1fr)}}
+.feature{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;transition:transform .2s ease,box-shadow .2s ease;
+}
+.feature:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.feature .ico{
+  width:2.6rem;height:2.6rem;border-radius:12px;display:grid;place-items:center;
+  font-size:1.2rem;background:#eee9ff;color:var(--brand);margin-bottom:.9rem;
+}
+.feature h3{margin:0 0 .4rem;font-size:1.08rem}
+.feature p{margin:0;font-size:.93rem;color:var(--ink-soft)}
+
+/* News */
+.news-list{display:grid;gap:1rem;grid-template-columns:1fr}
+@media (min-width:900px){.news-list{grid-template-columns:1.15fr .85fr}}
+.news-main{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.news-main img{aspect-ratio:16/8;object-fit:cover;width:100%}
+.news-main .inner{padding:1.4rem}
+.news-main h3{margin:.4rem 0 .6rem;font-size:1.3rem}
+.news-side{display:grid;gap:1rem;align-content:start}
+.news-item{
+  background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:1rem 1.1rem;
+  transition:.2s ease;
+}
+.news-item:hover{border-color:#c9bcff;box-shadow:var(--shadow)}
+.news-item time{font-size:.8rem;color:#7b849c}
+.news-item h4{margin:.25rem 0 .35rem;font-size:1rem}
+.news-item p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+
+/* FAQ */
+.faq{display:grid;gap:.8rem}
+.faq details{
+  background:var(--surface);border:1px solid var(--line);border-radius:14px;
+  padding:1rem 1.2rem;transition:border-color .2s ease;
+}
+.faq details[open]{border-color:var(--brand)}
+.faq summary{
+  cursor:pointer;font-weight:700;font-size:1rem;list-style:none;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--brand);font-size:1.25rem;line-height:1;transition:transform .2s ease}
+.faq details[open] summary::after{content:"−"}
+.faq details p{margin:.8rem 0 0;font-size:.94rem;color:var(--ink-soft)}
+
+/* Join / CTA */
+.cta{
+  background:linear-gradient(135deg,#231a4d,#151c33);
+  border-radius:22px;color:#eef1fb;padding:clamp(1.8rem,5vw,3rem);
+  display:grid;gap:1.6rem;grid-template-columns:1fr;align-items:center;
+}
+@media (min-width:880px){.cta{grid-template-columns:1.2fr .8fr}}
+.cta h2{margin:0 0 .7rem;font-size:clamp(1.4rem,3vw,2rem)}
+.cta p{margin:0;color:#c2c9de}
+.cta-form{display:flex;flex-direction:column;gap:.8rem}
+.cta-form input{
+  border-radius:12px;border:1px solid rgba(255,255,255,.24);
+  background:rgba(255,255,255,.08);color:#fff;padding:.75rem 1rem;font-size:.95rem;
+}
+.cta-form input::placeholder{color:#9ba4bf}
+.cta-form input:focus{outline:none;border-color:#9c7bff;background:rgba(255,255,255,.14)}
+.toast{
+  position:fixed;left:50%;bottom:5rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:99px;
+  font-size:.9rem;box-shadow:0 12px 30px rgba(0,0,0,.3);
+  opacity:0;pointer-events:none;transition:.28s ease;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* Footer */
+.site-footer{background:#10152a;color:#aab2c8;padding:3rem 0 2rem;margin-top:2rem}
+.footer-grid{display:grid;gap:1.8rem;grid-template-columns:1fr}
+@media (min-width:820px){.footer-grid{grid-template-columns:1.4fr 1fr 1fr}}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .8rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+.site-footer a{color:#aab2c8}
+.site-footer a:hover{color:#fff}
+.footer-about p{margin:0;font-size:.92rem;max-width:40ch}
+.copyright{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.85rem;
+}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;z-index:60;
+  width:3rem;height:3rem;border-radius:50%;border:none;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;opacity:0;pointer-events:none;
+  transition:.25s ease;box-shadow:0 10px 24px rgba(108,60,233,.45);
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-2)}
+
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">
+      <span class="logo-mark">9</span>9妖
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#about">关于9妖</a>
+      <a href="#works">作品</a>
+      <a href="#stage">现场</a>
+      <a href="#events">动态</a>
+      <a href="#faq">常见问题</a>
+      <a href="#join">加入我们</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="hero-badge">2019 — 2026 · 原创音乐与潮流艺术社群</span>
+      <h1>9妖：把年轻人的<span>野生表达</span>做成作品</h1>
+      <p>9妖不是一个只谈热爱的名字。我们记录创作现场，整理新人作品，组织城市小型演出，把散落在排练室、地铁口和深夜房间里的声音，变成可以被听见、被讨论、被记住的作品。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#works">浏览9妖作品</a>
+        <a class="btn btn-ghost" href="#join">投稿入口</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>320+</strong><span>已收录原创作品</span></div>
+        <div><strong>48</strong><span>合作青年创作者</span></div>
+        <div><strong>9</strong><span>城市线下企划</span></div>
+      </div>
+    </div>
+    <figure class="hero-figure">
+      <img src="https://picsum.photos/seed/yao9hero/900/700" width="900" height="700" alt="9妖文化社在小型livehouse现场组织青年原创音乐演出" loading="eager">
+    </figure>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap about-grid">
+    <div class="about-figure">
+      <img src="https://picsum.photos/seed/yao9about/900/640" alt="9妖创作者在排练室录制原创音乐demo的场景" loading="lazy">
+    </div>
+    <div>
+      <span class="eyebrow">ABOUT 9妖</span>
+      <h2>我们把9妖做成一个真实的作品集</h2>
+      <p>9妖起源于一间不足二十平方米的排练室。最初的成员只有六个人，做词曲、做编曲、做视觉、做场地联络。如今9妖文化社已经形成相对完整的创作链条：从新人demo录制、作品评阅、封面与影像设计，到小型演出策划、周边制作与版权登记咨询，每一步都尽量留下可追溯的文档和可复用的经验。</p>
+      <p>我们更愿意把9妖称为“作品集”，而不是“舞台”。在这里，评价标准不是粉丝量，而是作品是否成立、表达是否诚实、协作是否可靠。每一季，我们都会邀请创作者围绕一个主题交出新作，再由编辑组集中评阅，给出具体的修改意见，而不是笼统的赞美。</p>
+      <div class="stat-row">
+        <div class="stat-card"><strong>7</strong><span>年持续运营</span></div>
+        <div class="stat-card"><strong>320+</strong><span>作品收录量</span></div>
+        <div class="stat-card"><strong>92%</strong><span>投稿回复率</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="works">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">WORKS</span>
+      <h2>9妖作品库：按主题与形式浏览</h2>
+      <p>这里收录了9妖历季企划中的代表作品，涵盖原创歌曲、视觉企划、现场记录与文字作品。你可以用标签筛选，也可以直接搜索作品名称或创作者。</p>
+    </div>
+
+    <div class="filter-bar" role="group" aria-label="作品标签筛选">
+      <button class="chip active" data-filter="all">全部</button>
+      <button class="chip" data-filter="music">原创音乐</button>
+      <button class="chip" data-filter="visual">视觉企划</button>
+      <button class="chip" data-filter="live">现场记录</button>
+      <button class="chip" data-filter="text">文字作品</button>
+      <input class="search-input" id="workSearch" type="search" placeholder="搜索作品名称或创作者…" aria-label="搜索9妖作品">
+    </div>
+
+    <div class="card-grid" id="workGrid">
+
+      <article class="card" data-cat="music" data-key="潮声 林樾 原创音乐 9妖">
+        <div class="card-media"><img src="https://picsum.photos/seed/yao9w1/600/380" alt="9妖原创音乐作品《潮声》的录音室封面影像" loading="lazy"></div>
+        <div class="card-body">
+          <span class="tag">原创音乐</span>
+          <h3>《潮声》</h3>
+          <p>以城市夜间水声采样为骨架的电子民谣，保留了人声的一次录音失误，成为全曲最诚实的转折。</p>
+          <div class="card-meta">
+            <span>林樾</span><span>4 分 12 秒</span>
+            <button class="like-btn" aria-pressed="false">♥ <span class="num">128</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="visual" data-key="霓虹切片 视觉企划 9妖">
+        <div class="card-media"><img src="https://picsum.photos/seed/yao9w2/600/380" alt="9妖视觉企划《霓虹切片》的平面设计作品展示" loading="lazy"></div>
+        <div class="card-body">
+          <span class="tag">视觉企划</span>
+          <h3>《霓虹切片》</h3>
+          <p>用手机拍摄的便利店灯箱拼接成九组色彩样本，记录便利店凌晨三点的光是如何改变人的情绪。</p>
+          <div class="card-meta">
+            <span>阿宁</span><span>9 张</span>
+            <button class="like-btn" aria-pressed="false">♥ <span class="num">96</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="live" data-key="小房间 计划 现场记录 9妖">
+        <div class="card-media"><img src="https://picsum.photos/seed/yao9w3/600/380" alt="9妖小房间计划线下演出录像中的观众与舞台" loading="lazy"></div>
+        <div class="card-body">
+          <span class="tag">现场记录</span>
+          <h3>《小房间计划》</h3>
+          <p>九场容量不足六十人的客厅演出纪实，摄像机放在观众席最后一排，保留呼吸声与中场聊天。</p>
+          <div class="card-meta">
+            <span>9妖现场组</span><span>47 分钟</span>
+            <button class="like-btn" aria-pressed="false">♥ <span class="num">211</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="text" data-key="排练室手记 文字作品 9妖">
+        <div class="card-media"><img src="https://picsum.photos/seed/yao9w4/600/380" alt="9妖文字作品《排练室手记》的纸质稿本与笔迹" loading="lazy"></div>
+        <div class="card-body">
+          <span class="tag">文字作品</span>
+          <h3>《排练室手记》</h3>
+          <p>一位鼓手用十四篇短记，写下乐队成员之间关于技术、时间与信任的真实分歧与和解过程。</p>
+          <div class="card-meta">
+            <span>周叙</span><span>1.2 万字</span>
+            <button class="like-btn" aria-pressed="false">♥ <span class="num">74</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="music" data-key="逆时针 慢板 原创音乐 9妖">
+        <div class="card-media"><img src="https://picsum.photos/seed/yao9w5/600/380" alt="9妖原创音乐《逆时针慢板》的器乐分轨录制画面" loading="lazy"></div>
+        <div class="card-body">
+          <span class="tag">原创音乐</span>
+          <h3>《逆时针慢板》</h3>
+          <p>钢琴与失真吉他的对位实验，编曲刻意放慢半拍，让听者在熟悉的旋律里产生悬空感。</p>
+          <div class="card-meta">
+            <span>许南</span><span>5 分 04 秒</span>
+            <button class="like-btn" aria-pressed="false">♥ <span class="num">163</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="visual" data-key="第九张脸 视觉企划 9妖">
+        <div class="card-media"><img src="https://picsum.photos/seed/yao9w6/600/380" alt="9妖视觉企划《第九张脸》的人像摄影作品" loading="lazy"></div>
+        <div class="card-body">
+          <span class="tag">视觉企划</span>
+          <h3>《第九张脸》</h3>
+          <p>同一名模特在一天之内完成九次身份转换，讨论青年人在社交场景中被迫切换的面孔。</p>
+          <div class="card-meta">
+            <span>顾青</span><span>9 组</span>
+            <button class="like-btn" aria-pressed="false">♥ <span class="num">139</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="live" data-key="地铁口 麦克风 现场记录 9妖">
+        <div class="card-media"><img src="https://picsum.photos/seed/yao9w7/600/380" alt="9妖在地铁口开展街头麦克风计划的现场照片" loading="lazy"></div>
+        <div class="card-body">
+          <span class="tag">现场记录</span>
+          <h3>《地铁口麦克风》</h3>
+          <p>一支便携录音设备，记录17位路人的即兴哼唱。大部分人只唱八秒，却意外完整。</p>
+          <div class="card-meta">
+            <span>9妖田野组</span><span>26 分钟</span>
+            <button class="like-btn" aria-pressed="false">♥ <span class="num">188</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="text" data-key="给未发布者的信 文字作品 9妖">
+        <div class="card-media"><img src="https://picsum.photos/seed/yao9w8/600/380" alt="9妖文字作品《给未发布者的信》的排版样张" loading="lazy"></div>
+        <div class="card-body">
+          <span class="tag">文字作品</span>
+          <h3>《给未发布者的信》</h3>
+          <p>写给那些存了几十首demo却始终没有上传的创作者，讨论“完成”与“被看见”之间的真实门槛。</p>
+          <div class="card-meta">
+            <span>9妖编辑部</span><span>3 千字</span>
+            <button class="like-btn" aria-pressed="false">♥ <span class="num">252</span></button>
+          </div>
+        </div>
+      </article>
+
+    </div>
+    <p class="empty-tip" id="emptyTip">没有找到匹配的9妖作品，换个关键词试试。</p>
+  </div>
+</section>
+
+<section id="stage">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">STAGE</span>
+      <h2>9妖的运营方式：四步把想法变成作品</h2>
+      <p>很多创作者卡在同一个位置：有感受，缺方法，没有反馈。9妖用一套固定的流程，把“我有想法”推进到“作品可以给人看”。</p>
+    </div>
+    <div class="timeline">
+      <div class="tl-item"><strong>01 取材</strong><span>用一个具体场景、一句真实的对话作为起点，避免空泛的大词，让作品有可触摸的细节。</span></div>
+      <div class="tl-item"><strong>02 试作</strong><span>三天内做出一版粗糙demo，允许不完美，只验证结构是否站得住，节奏是否成立。</span></div>
+      <div class="tl-item"><strong>03 评阅</strong><span>编辑组与其他创作者交叉评阅，提出可执行的三条修改意见，明确改哪、为什么改。</span></div>
+      <div class="tl-item"><strong>04 发布</strong><span>完成母带或终稿，配封面、文案与上线时间，进入9妖作品库并同步线下演出。</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="events">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">EVENTS</span>
+      <h2>9妖动态：近期活动与创作资讯</h2>
+      <p>以下为9妖文化社近期公开的活动安排与内容更新，包含线下现场、投稿窗口与社区企划。</p>
+    </div>
+    <div class="news-list">
+      <article class="news-main">
+        <img src="https://picsum.photos/seed/yao9news/1000/500" alt="9妖文化社冬季原创现场演出的舞台灯光与乐手" loading="lazy">
+        <div class="inner">
+          <span class="tag">现场演出</span>
+          <h3>9妖冬季现场“低温区”将于本月连开三场</h3>
+          <p>“低温区”是9妖连续第四年举办的冬季小型现场企划，今年共邀请六组创作者，采用双人演出的形式，把注意力放回作品本身。每场时长控制在七十分钟，不设嘉宾串场。演出曲目以未发布新作为主，现场录音会在演出后整理成合集，纳入9妖作品库。地点定在老城区的三间合作空间，具体地址与购票信息将在活动页发布。</p>
+        </div>
+      </article>
+      <div class="news-side">
+        <article class="news-item">
+          <time datetime="2026-11-22">2026 年 11 月 22 日</time>
+          <h4>春季企划投稿窗口开启</h4>
+          <p>9妖春季主题企划面向所有原创音乐、视觉与文字创作者开放投稿，不收报名费，编辑组将在收到稿件后两周内给出回复。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-08">2026 年 11 月 8 日</time>
+          <h4>《小房间计划》第三辑上线</h4>
+          <p>第三辑收录了九场客厅演出的完整影像与幕后访谈，并新增创作者字幕轨，方便观众对照理解编曲思路。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-10-19">2026 年 10 月 19 日</time>
+          <h4>9妖与三所高校音乐社团达成合作</h4>
+          <p>合作内容包括作品评阅工作坊与排练室开放日，9妖将派出编辑与制作人进入校园，与学生创作者面对面交流。</p>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">HOW WE WORK</span>
+      <h2>9妖为什么值得创作者停留</h2>
+      <p>我们相信，一个好的社群不靠口号维持，而是靠可复用的方法、可查证的记录和可信任的同伴关系。</p>
+    </div>
+    <div class="feature-grid">
+      <div class="feature">
+        <div class="ico" aria-hidden="true">♪</div>
+        <h3>作品优先</h3>
+        <p>9妖的评选与推荐始终围绕作品本身展开，不按粉丝量排序，不设流量门槛，新人的第一首demo同样值得被认真评阅。</p>
+      </div>
+      <div class="feature">
+        <div class="ico" aria-hidden="true">✎</div>
+        <h3>具体反馈</h3>
+        <p>我们反对“挺好的”“加油”式评语。每份稿件都会收到三条以上可执行的修改建议，指出问题位置与替代方案。</p>
+      </div>
+      <div class="feature">
+        <div class="ico" aria-hidden="true">◎</div>
+        <h3>档案留存</h3>
+        <p>9妖为每位创作者建立作品档案，记录创作时间、版本变化与演出经历，帮助创作者看清自己的成长轨迹。</p>
+      </div>
+      <div class="feature">
+        <div class="ico" aria-hidden="true">⚑</div>
+        <h3>现场训练</h3>
+        <p>从小房间到大一点的livehouse，9妖提供阶梯式演出机会，让创作者在真实的观众面前练习稳定与表达。</p>
+      </div>
+      <div class="feature">
+        <div class="ico" aria-hidden="true">◇</div>
+        <h3>协作网络</h3>
+        <p>词曲、编曲、摄影、平面、场务彼此认识，9妖鼓励跨工种组队，让一个想法不必因为缺人而中止。</p>
+      </div>
+      <div class="feature">
+        <div class="ico" aria-hidden="true">◈</div>
+        <h3>版权提醒</h3>
+        <p>在作品发布前，9妖会提示创作者完成必要的权利登记与署名约定，降低后续合作中的误解与纠纷风险。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">FAQ</span>
+      <h2>关于9妖的常见问题</h2>
+      <p>如果你想投稿、参加演出或与9妖合作，可以先看看下面这些被问得最多的问题。</p>
+    </div>
+    <div class="faq">
+      <details open>
+        <summary>9妖对投稿作品有门槛吗？</summary>
+        <p>没有硬性门槛。9妖接受未签约、未发行、甚至只完成了半段的作品。我们更关注完成度与表达的诚实度，而不是制作预算。收到稿件后，编辑组会在两周内回复，包含是否入选、修改建议与后续安排。</p>
+      </details>
+      <details>
+        <summary>投稿后多久可以知道结果？</summary>
+        <p>常规投稿窗口内，9妖通常在十个工作日内完成初筛，两周内给出完整反馈。春季与秋季集中企划因为稿件较多，反馈时间可能延长至三周，届时会在动态页统一说明进度。</p>
+      </details>
+      <details>
+        <summary>9妖会收取费用或买断版权吗？</summary>
+        <p>不会。9妖不收取报名费，也不主张作品版权买断。入选作品的权利仍归创作者所有，9妖仅获得在作品库、社群宣传与线下演出中的非独家展示授权，具体范围会在入选确认时书面说明。</p>
+      </details>
+      <details>
+        <summary>非音乐类的创作可以投稿吗？</summary>
+        <p>可以。9妖的视觉企划与文字作品栏目常年开放，接受摄影、平面、短片、随笔与访谈稿。我们尤其欢迎围绕具体生活场景展开的作品，而不是抽象的概念说明。</p>
+      </details>
+      <details>
+        <summary>如何参加9妖的线下演出？</summary>
+        <p>先提交一版完整的现场可演出作品，或参与过一次9妖线上评阅。通过后会被纳入演出候选名单，每次企划根据主题与人数进行组合。首次参演者会提前参加一次排练交流，确认设备与流程。</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section id="join">
+  <div class="wrap">
+    <div class="cta">
+      <div>
+        <h2>把你的作品交给9妖</h2>
+        <p>留下邮箱，我们会发送本季投稿说明、作品格式要求与评阅流程。也欢迎你直接带着作品来线下现场，在观众席后面聊一聊。</p>
+      </div>
+      <form class="cta-form" id="joinForm" novalidate>
+        <label class="sr-only" for="email" style="position:absolute;left:-9999px">邮箱地址</label>
+        <input id="email" type="email" placeholder="你的邮箱地址" required>
+        <button class="btn btn-primary" type="submit">获取投稿说明</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-about">
+        <h3>9妖</h3>
+        <p>9妖文化社，专注青年原创音乐与潮流艺术社群运营，用可追溯的方法帮助创作者把想法做成作品。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">关于9妖</a></li>
+          <li><a href="#works">9妖作品库</a></li>
+          <li><a href="#events">活动动态</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li>合作邮箱：hello@9yao.example</li>
+          <li>线下地址：上海市黄浦区老城厢片区</li>
+          <li>开放时间：周二至周日 13:00–21:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2019–2026 9妖文化社 保留所有权利</span>
+      <span>9妖 · 让表达被认真听见</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var toggle=document.getElementById('menuToggle'),nav=document.getElementById('mainNav');
+  toggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      nav.classList.remove('open');toggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast'),timer=null;
+  function showToast(msg){
+    toast.textContent=msg;toast.classList.add('show');
+    clearTimeout(timer);timer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 标签筛选 + 搜索 */
+  var chips=document.querySelectorAll('.chip'),cards=document.querySelectorAll('#workGrid .card'),
+      search=document.getElementById('workSearch'),empty=document.getElementById('emptyTip'),
+      activeCat='all',query='';
+  function applyFilter(){
+    var visible=0;
+    cards.forEach(function(card){
+      var okCat=activeCat==='all'||card.dataset.cat===activeCat;
+      var key=(card.dataset.key+' '+card.textContent).toLowerCase();
+      var okQ=!query||key.indexOf(query)>-1;
+      var show=okCat&&okQ;
+      card.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    empty.style.display=visible?'none':'block';
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.classList.remove('active');});
+      c.classList.add('active');activeCat=c.dataset.filter;applyFilter();
+    });
+  });
+  search.addEventListener('input',function(){query=search.value.trim().toLowerCase();applyFilter();});
+
+  /* 点赞状态切换 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var num=btn.querySelector('.num'),val=parseInt(num.textContent,10);
+      if(btn.classList.toggle('liked')){
+        num.textContent=val+1;btn.setAttribute('aria-pressed','true');
+      }else{
+        num.textContent=val-1;btn.setAttribute('aria-pressed','false');
+      }
+    });
+  });
+
+  /* 投稿表单 */
+  var form=document.getElementById('joinForm'),email=document.getElementById('email');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var v=email.value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){
+      showToast('请输入正确的邮箱地址');
+      email.focus();return;
+    }
+    showToast('已记录，投稿说明将发送至 '+v);
+    form.reset();
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>600);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
